@@ -29,6 +29,78 @@ struct Config {
 struct Manifest {
     files: BTreeMap<String, String>,
 }
+// Validate object keys before serde_json can collapse duplicates into a map.
+// Includes nested evaluation objects and the SafeTensors header.
+struct UniqueJson;
+impl<'de> serde::Deserialize<'de> for UniqueJson {
+    fn deserialize<D: serde::Deserializer<'de>>(d: D) -> std::result::Result<Self, D::Error> {
+        d.deserialize_any(UniqueJson)
+    }
+}
+impl<'de> serde::de::Visitor<'de> for UniqueJson {
+    type Value = Self;
+    fn expecting(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+        f.write_str("JSON without repeated keys")
+    }
+    fn visit_map<M: serde::de::MapAccess<'de>>(
+        self,
+        mut map: M,
+    ) -> std::result::Result<Self, M::Error> {
+        let mut seen = BTreeSet::new();
+        while let Some(key) = map.next_key::<String>()? {
+            if !seen.insert(key) {
+                return Err(serde::de::Error::custom("duplicate JSON key"));
+            }
+            map.next_value::<UniqueJson>()?;
+        }
+        Ok(self)
+    }
+    fn visit_seq<S: serde::de::SeqAccess<'de>>(
+        self,
+        mut seq: S,
+    ) -> std::result::Result<Self, S::Error> {
+        while seq.next_element::<UniqueJson>()?.is_some() {}
+        Ok(self)
+    }
+    fn visit_str<E>(self, _: &str) -> std::result::Result<Self, E> {
+        Ok(self)
+    }
+    fn visit_bool<E>(self, _: bool) -> std::result::Result<Self, E> {
+        Ok(self)
+    }
+    fn visit_unit<E>(self) -> std::result::Result<Self, E> {
+        Ok(self)
+    }
+    fn visit_i64<E>(self, _: i64) -> std::result::Result<Self, E> {
+        Ok(self)
+    }
+    fn visit_u64<E>(self, _: u64) -> std::result::Result<Self, E> {
+        Ok(self)
+    }
+    fn visit_f64<E>(self, _: f64) -> std::result::Result<Self, E> {
+        Ok(self)
+    }
+}
+fn validate_text(files: &Files) -> Result<()> {
+    for (name, bytes) in files {
+        if name == MODEL {
+            let prefix = bytes.get(..8).ok_or("missing header size")?;
+            let len = usize::try_from(u64::from_le_bytes(prefix.try_into()?))?;
+            serde_json::from_slice::<UniqueJson>(
+                bytes[8..].get(..len).ok_or("invalid header size")?,
+            )?;
+            continue;
+        }
+        let text = std::str::from_utf8(bytes)?;
+        if text.starts_with('\u{feff}') || text.contains('\r') {
+            return Err("expected LF and no BOM".into());
+        }
+        if name.ends_with(".json") {
+            serde_json::from_slice::<UniqueJson>(bytes)?;
+        }
+    }
+    Ok(())
+}
 fn hashes(files: &Files) -> BTreeMap<String, String> {
     files
         .iter()
@@ -245,6 +317,7 @@ impl Package {
             return Err("package exceeds limit".into());
         }
         let get = |k: &str| files.get(k).ok_or_else(|| format!("missing {k}"));
+        validate_text(&files)?;
         let manifest: Manifest = serde_json::from_slice(get(MANIFEST)?)?;
         if manifest.files != hashes(&files) {
             return Err("manifest mismatch".into());

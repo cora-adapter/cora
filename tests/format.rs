@@ -167,3 +167,20 @@ fn duplicate_central_directory_entry_rejected() {
     let err = Package::load(&path).err().expect("duplicate must fail");
     assert!(err.to_string().contains("duplicate"), "{err}");
 }
+
+#[test]
+fn reject_ambiguous_text_even_with_fresh_hashes() {
+    let tmp = tempdir().unwrap();
+    let root = tmp.path().join("package");
+    fixture().save(&root, false).unwrap();
+    replace(
+        &root,
+        "evaluation.json",
+        br#"{"case":[{"a":1,"\u0061":2}]}"#,
+    );
+    assert!(Package::load(&root).is_err());
+    replace(&root, "evaluation.json", b"{}");
+    assert!(Package::load(&root).is_ok());
+    replace(&root, "README.md", b"card\r\n");
+    assert!(Package::load(&root).is_err());
+}
