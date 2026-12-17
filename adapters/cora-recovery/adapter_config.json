@@ -1,0 +1,16 @@
+{
+  "format": "cora",
+  "version": "1.0-rc.1",
+  "architecture": "lexical-rank2",
+  "rank": 2,
+  "alpha": 2.0,
+  "pages": [
+    "certificate-expiry.md",
+    "corrupted-cache.md",
+    "disk-pressure.md",
+    "migration-rollback.md",
+    "partial-deploy.md",
+    "poisoned-ci.md"
+  ],
+  "base": "wiki-rank2-v1:0342ca2ca1f2a4a9a081035c81e7b24d32e6b9a1a7868092c986a4b169e81587"
+}

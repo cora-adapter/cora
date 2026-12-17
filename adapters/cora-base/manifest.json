@@ -1,0 +1,17 @@
+{
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "62e1ee8ef5c6890e6ce5c725a4efce64f96b762bc0fb88a2fe719ed15b9a6f7d",
+    "adapter_config.json": "e2a8ed1f53ad3feb02c0416e6fc9b3668c948e9b17a564b212038c14826f7bb9",
+    "adapter_model.safetensors": "9f3cd4a21d550c1ecad1b0f2d649bf71833e0206986271bc8158088862a8eaf1",
+    "evaluation.json": "0b2d03a42aacabe68d5bf20773554de06481f3ccc4daa418b512aca316f43d67",
+    "knowledge/dependency-resolution.md": "2ca3976c9e9f048b560aa225f13f7269cd2ba11aa3e9560b9aeb1d963d368e2a",
+    "knowledge/index.md": "b47f4d55162e2dcc1344e07bfcd163ce241a9f1cfd40e342efa7c5482c18c5ba",
+    "knowledge/link-failure.md": "8bbcd2f845e06eaa6a31db8527e705b18d9532c303a289f3cee1ec76e9483848",
+    "knowledge/release-artifact-integrity.md": "6a3d388dace0e2bf2f9d41e62839d155296fdcd05e948ba4aaaf8a401887b4bf",
+    "knowledge/release-rollback.md": "452b0af4d9da343cb517bcb937ac3bda0bfafdfd836f3d6635cd777599dedb98",
+    "knowledge/test-suite-regression.md": "80216959405b42313e775aff758859e64e887d7bb7e7c3705b3689b24adf3154",
+    "knowledge/unstable-test.md": "93dc8ea457e0abb91570a8758c7e08a0bbb91ccf5a74526e0cd432b94d902797",
+    "vocabulary.json": "0b820d6b42d8254a5d59efdc28255621d2584bd9d4a2cbb1df4797c4ef66e215"
+  }
+}

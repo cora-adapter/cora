@@ -1,0 +1,17 @@
+{
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "fe413822be87bba3055ac60d60d4105f82291e941cf495147c14a8dccbb33a27",
+    "adapter_config.json": "2622a826d9f803a4c20dab153017a11d66143229cb60484cb3dd6e5d697cd056",
+    "adapter_model.safetensors": "93c1b3afa153c440bf4de6d85bebcc782410cfd1bcda99891fe7d279b70ae25b",
+    "evaluation.json": "acf3c6824821fde70d6f0c75a1c603bb29f24e26f06e08dabfefc6723f9f3f0f",
+    "knowledge/cross-compilation.md": "28c3e714765dadc8f34398509313ef62e3e91dbea5dd65f9d1873c322f6937d5",
+    "knowledge/feature-resolution.md": "5fce4a82e2faa5cbb71381e35ebe958eb7782d88767e0e9a00f69c5ffedfcaeb",
+    "knowledge/incremental-cache.md": "c640970ac2bd6007766e1e405456862789b419d7788579f9f741ed859cd8bde7",
+    "knowledge/index.md": "e99039c9bd6eb86ecd3cdbbb89931f7ed4229fc2fc7226e4032806c0c8d6fc56",
+    "knowledge/offline-vendoring.md": "04a6589ddb2b6049bf7ae64a1c322d1399b337979ec83ef0756dec27e1a04f43",
+    "knowledge/reproducible-timestamps.md": "a9ef15cfa2e3b3974de8e93e68c32e4b1a8c4f8d4b1555e060609578093213a6",
+    "knowledge/workspace-drift.md": "cbf6212b9e62657d5de51ae37e6e7f7f000df5fc2805f3efeeac10bea224b467",
+    "vocabulary.json": "23a3c78ccd5a3f019e0f156765cd6b2140b97ce03f701349ba6b01bd9085c490"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "fixture": "tests/conformance/asymmetric",
+  "alpha": 3.0,
+  "vocabulary": [
+    "build",
+    "cache",
+    "link",
+    "stamp",
+    "vendor"
+  ],
+  "pages": [
+    "alpha.md",
+    "beta.md",
+    "gamma.md"
+  ],
+  "queries": {
+    "build stamp vendor": {
+      "scores": {
+        "alpha.md": 1.4375,
+        "beta.md": 10.0,
+        "gamma.md": -0.84375
+      },
+      "status": "retrieved",
+      "source": "beta.md"
+    },
+    "flaky mismatch": {
+      "scores": {
+        "alpha.md": 0.0,
+        "beta.md": 0.0,
+        "gamma.md": 2.0
+      },
+      "status": "retrieved",
+      "source": "gamma.md"
+    },
+    "cache": {
+      "scores": {
+        "alpha.md": 0.25,
+        "beta.md": 1.03125,
+        "gamma.md": 0.5625
+      },
+      "status": "retrieved",
+      "source": "beta.md"
+    },
+    "nothingmatches": {
+      "scores": {
+        "alpha.md": 0.0,
+        "beta.md": 0.0,
+        "gamma.md": 0.0
+      },
+      "status": "abstain",
+      "source": null
+    }
+  }
+}

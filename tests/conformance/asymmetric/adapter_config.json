@@ -1,0 +1,13 @@
+{
+  "format": "cora",
+  "version": "1.0-rc.1",
+  "architecture": "lexical-rank2",
+  "rank": 2,
+  "alpha": 3.0,
+  "pages": [
+    "alpha.md",
+    "beta.md",
+    "gamma.md"
+  ],
+  "base": "wiki-rank2-v1:d9ef43b0d8a65007aea843b8634e680ad1bca137df6b63a9c957cdca6c7eaf36"
+}

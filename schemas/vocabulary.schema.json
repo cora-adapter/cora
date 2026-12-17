@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/cora-adapter/cora/main/schemas/vocabulary.schema.json",
+  "title": "CoRA vocabulary.json",
+  "description": "Unique nonempty terms ordered by UTF-8 bytes. Strict sorting is checked by scripts/verify.py.",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": { "type": "string", "minLength": 1 }
+}

@@ -1,0 +1,24 @@
+{"input": {"query": "cached build output differs from a clean build"}, "source": "corrupted-cache.md"}
+{"input": {"query": "cache entries fail their own checksum"}, "source": "corrupted-cache.md"}
+{"input": {"query": "remove the whole cache directory and rebuild"}, "source": "corrupted-cache.md"}
+{"input": {"query": "how many entries are in the cache directory"}, "source": "corrupted-cache.md"}
+{"input": {"query": "cache produced a wrong result, stale or corrupt"}, "source": "corrupted-cache.md"}
+{"input": {"query": "truncated entry found in the cache folder"}, "source": "corrupted-cache.md"}
+{"input": {"query": "shared CI cache serves a bad artifact to later jobs"}, "source": "poisoned-ci.md"}
+{"input": {"query": "purge the cache namespace for this branch only"}, "source": "poisoned-ci.md"}
+{"input": {"query": "uncached run passes while the cached run fails"}, "source": "poisoned-ci.md"}
+{"input": {"query": "the artifact digest from the cached job does not match"}, "source": "poisoned-ci.md"}
+{"input": {"query": "keep the cache write disabled until the job is fixed"}, "source": "poisoned-ci.md"}
+{"input": {"query": "an earlier job wrote the entry that broke the build"}, "source": "poisoned-ci.md"}
+{"input": {"query": "reverse the schema migration and restore the backup"}, "source": "migration-rollback.md"}
+{"input": {"query": "rollback the application before applying the reverse script"}, "source": "migration-rollback.md"}
+{"input": {"query": "the new version writes data the old version cannot read"}, "source": "migration-rollback.md"}
+{"input": {"query": "take a backup of the affected tables first"}, "source": "migration-rollback.md"}
+{"input": {"query": "verify the rollback with a read and one write"}, "source": "migration-rollback.md"}
+{"input": {"query": "keep the forward and reverse migration in one review"}, "source": "migration-rollback.md"}
+{"input": {"query": "some instances still serve the old build"}, "source": "partial-deploy.md"}
+{"input": {"query": "compare the version reported by each instance"}, "source": "partial-deploy.md"}
+{"input": {"query": "the image was replaced instead of restarted"}, "source": "partial-deploy.md"}
+{"input": {"query": "verify the image digest on every instance"}, "source": "partial-deploy.md"}
+{"input": {"query": "health checks fail while the versions differ"}, "source": "partial-deploy.md"}
+{"input": {"query": "connection pool limits during the mixed versions"}, "source": "partial-deploy.md"}

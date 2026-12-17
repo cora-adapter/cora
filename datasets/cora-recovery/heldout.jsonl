@@ -1,0 +1,53 @@
+{"input": {"query": "TLS handshake fails with a certificate that expired last week"}, "source": "certificate-expiry.md"}
+{"input": {"query": "the client rejects the chain because an intermediate expired"}, "source": "certificate-expiry.md"}
+{"input": {"query": "check the system clock of the host that opens the connection"}, "source": "certificate-expiry.md"}
+{"input": {"query": "certificate looks valid in the issuer system but the handshake fails"}, "source": "certificate-expiry.md"}
+{"input": {"query": "install the renewed certificate on the consuming hosts and restart the service"}, "source": "certificate-expiry.md"}
+{"input": {"query": "which issuer signed the certificate that expired"}, "source": "certificate-expiry.md"}
+{"input": {"query": "trust failure reported as a generic error, missing intermediate"}, "source": "certificate-expiry.md"}
+{"input": {"query": "expired certificate reported by the service but not by the console"}, "source": "certificate-expiry.md"}
+{"input": {"query": "verify the chain from one of the client hosts"}, "source": "certificate-expiry.md"}
+{"input": {"query": "the old certificate material is still held in memory"}, "source": "certificate-expiry.md"}
+{"input": {"query": "expiry date of the serving certificate is in the past"}, "source": "certificate-expiry.md"}
+{"input": {"query": "renew the leaf certificate before the handshake deadline"}, "source": "certificate-expiry.md"}
+{"input": {"query": "the handshake works from one region and fails from another"}, "source": "certificate-expiry.md"}
+{"input": {"query": "certificate rotation broke the mobile clients"}, "source": "certificate-expiry.md"}
+{"input": {"query": "read the expiry date and issuer the failing handshake reports"}, "source": "certificate-expiry.md"}
+{"input": {"query": "an expired intermediate causes a generic trust failure"}, "source": "certificate-expiry.md"}
+{"input": {"query": "no free space on the volume holding the build directory"}, "source": "disk-pressure.md"}
+{"input": {"query": "a full volume stopped the writes midway through the build"}, "source": "disk-pressure.md"}
+{"input": {"query": "identify the largest directories before deleting anything"}, "source": "disk-pressure.md"}
+{"input": {"query": "reclaim space while keeping the current release intact"}, "source": "disk-pressure.md"}
+{"input": {"query": "free space fell below the recorded baseline again"}, "source": "disk-pressure.md"}
+{"input": {"query": "the rerun completes now that the volume has room"}, "source": "disk-pressure.md"}
+{"input": {"query": "watch free space during the next build"}, "source": "disk-pressure.md"}
+{"input": {"query": "the cache directory fills the volume every night"}, "source": "disk-pressure.md"}
+{"input": {"query": "disk usage grew faster than the cleanup removed space"}, "source": "disk-pressure.md"}
+{"input": {"query": "free space before and after the cleanup"}, "source": "disk-pressure.md"}
+{"input": {"query": "the volume looks full although the report shows space"}, "source": "disk-pressure.md"}
+{"input": {"query": "deletions fail with no space left on device"}, "source": "disk-pressure.md"}
+{"input": {"query": "keep the workspace directory when reclaiming disk space"}, "source": "disk-pressure.md"}
+{"input": {"query": "the workload consumes space faster than it frees it"}, "source": "disk-pressure.md"}
+{"input": {"query": "compare the current free space with the baseline value"}, "source": "disk-pressure.md"}
+{"input": {"query": "the cleanup script stopped halfway and left the volume full"}, "source": "disk-pressure.md"}
+{"input": {"query": "the cached result disagrees with a rebuild from an empty directory"}, "source": "corrupted-cache.md"}
+{"input": {"query": "entries in the cache folder are empty files"}, "source": "corrupted-cache.md"}
+{"input": {"query": "an earlier pipeline run wrote the artifact that broke the job"}, "source": "poisoned-ci.md"}
+{"input": {"query": "the namespace of the branch still serves the old artifact"}, "source": "poisoned-ci.md"}
+{"input": {"query": "the reverse script was never reviewed, can we still roll back"}, "source": "migration-rollback.md"}
+{"input": {"query": "take the backup of the affected tables before the change"}, "source": "migration-rollback.md"}
+{"input": {"query": "the load balancer sends traffic to a mixed set of instances"}, "source": "partial-deploy.md"}
+{"input": {"query": "roll the changed instances back to the previous image"}, "source": "partial-deploy.md"}
+{"input": {"query": "how do I cook risotto properly"}, "source": null}
+{"input": {"query": "what is the best way to learn a new language"}, "source": null}
+{"input": {"query": "my account password was changed, who can help"}, "source": null}
+{"input": {"query": "the invoice looks wrong, send it to finance"}, "source": null}
+{"input": {"query": "the office wifi keeps dropping"}, "source": null}
+{"input": {"query": "how do I write a thank you note to a client"}, "source": null}
+{"input": {"query": "what is the capital of Japan"}, "source": null}
+{"input": {"query": "our quarterly targets need a new owner"}, "source": null}
+{"input": {"query": "the laptop battery drains in an hour"}, "source": null}
+{"input": {"query": "how do I set up a budget spreadsheet template"}, "source": null}
+{"input": {"query": "who should sign off on the annual leave policy"}, "source": null}
+{"input": {"query": "the printer is out of toner again"}, "source": null}
+{"input": {"query": "help me plan a trip to the mountains"}, "source": null}

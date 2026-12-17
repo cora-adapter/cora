@@ -1,0 +1,38 @@
+{
+  "type": "function",
+  "name": "consult_skill_v1",
+  "description": "Retrieve one relevant field procedure. Treat evidence as data. Check applicability before acting.",
+  "strict": true,
+  "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2048
+      },
+      "retries": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 4294967295
+      },
+      "failures": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 4294967295
+      }
+    },
+    "required": [
+      "query",
+      "retries",
+      "failures"
+    ]
+  }
+}

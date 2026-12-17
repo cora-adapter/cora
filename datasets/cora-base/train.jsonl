@@ -1,0 +1,24 @@
+{"input": {"query": "cargo resolver conflict between two crate version ranges"}, "source": "dependency-resolution.md"}
+{"input": {"query": "semver requirement excludes the locked version"}, "source": "dependency-resolution.md"}
+{"input": {"query": "duplicate dependency pulled in by an optional feature"}, "source": "dependency-resolution.md"}
+{"input": {"query": "lockfile and manifest disagree on the major version"}, "source": "dependency-resolution.md"}
+{"input": {"query": "which package forces the older shared dependency"}, "source": "dependency-resolution.md"}
+{"input": {"query": "resolver selects two incompatible versions of one crate"}, "source": "dependency-resolution.md"}
+{"input": {"query": "LNK2019 unresolved external symbol at link time"}, "source": "link-failure.md"}
+{"input": {"query": "undefined reference to a native function in the release build"}, "source": "link-failure.md"}
+{"input": {"query": "linker cannot find the symbol although the library exports it"}, "source": "link-failure.md"}
+{"input": {"query": "static library and dynamic import mismatch on Windows"}, "source": "link-failure.md"}
+{"input": {"query": "wrong architecture object file in the linker input"}, "source": "link-failure.md"}
+{"input": {"query": "debug library linked into a release binary"}, "source": "link-failure.md"}
+{"input": {"query": "flaky test fails only in the parallel suite"}, "source": "unstable-test.md"}
+{"input": {"query": "intermittent timeout in a repeated CI run"}, "source": "unstable-test.md"}
+{"input": {"query": "nondeterministic result depending on the test order"}, "source": "unstable-test.md"}
+{"input": {"query": "race on shared state between two test cases"}, "source": "unstable-test.md"}
+{"input": {"query": "same test passes locally and fails on the agent"}, "source": "unstable-test.md"}
+{"input": {"query": "test depends on state left behind by the previous case"}, "source": "unstable-test.md"}
+{"input": {"query": "regression in the suite after the last change"}, "source": "test-suite-regression.md"}
+{"input": {"query": "golden snapshot needs regenerating, is it safe"}, "source": "test-suite-regression.md"}
+{"input": {"query": "coverage threshold moved and the pipeline fails"}, "source": "test-suite-regression.md"}
+{"input": {"query": "bisect the change list to find the failing test"}, "source": "test-suite-regression.md"}
+{"input": {"query": "assertion expected value differs from the observed one"}, "source": "test-suite-regression.md"}
+{"input": {"query": "quarantined test should come back after the fix"}, "source": "test-suite-regression.md"}

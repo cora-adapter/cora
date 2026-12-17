@@ -1,0 +1,44 @@
+[
+  {
+    "input": {
+      "query": "Windows LNK2019 on release"
+    },
+    "source": "link.md"
+  },
+  {
+    "input": {
+      "query": "CI flakes intermittent timeout"
+    },
+    "source": "tests.md"
+  },
+  {
+    "input": {
+      "query": "semver requirements diverged"
+    },
+    "source": "deps.md"
+  },
+  {
+    "input": {
+      "query": "lockfile constraints"
+    },
+    "source": "deps.md"
+  },
+  {
+    "input": {
+      "query": "architecture linker"
+    },
+    "source": "link.md"
+  },
+  {
+    "input": {
+      "query": "parallel seed"
+    },
+    "source": "tests.md"
+  },
+  {
+    "input": {
+      "query": "compose jazz"
+    },
+    "source": null
+  }
+]

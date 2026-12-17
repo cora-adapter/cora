@@ -1,0 +1,14 @@
+{
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "d091f0ff96318325bfd164405ecc313779bcc23b97e26c86868f118c61dc8c05",
+    "adapter_config.json": "2277b76eec24c8d6deee6a94d382c54bc6b6f11da95519d5f93625de9e3a6f63",
+    "adapter_model.safetensors": "e9517fb3eeeab42fad39cf37a8f691c5a657fe5aa3efce4cf1274f214df2c67e",
+    "evaluation.json": "4e89a6455c8bfb10367fc09b74a3fdfcb6554f6c3fb6bc893c6f50b5844861b4",
+    "knowledge/alpha.md": "64dd7b0d2a3f2b3f3589da3ab915639c486d1bf7131b77355841bf4b65d906a3",
+    "knowledge/beta.md": "838baa83d4f0c74dc6e813d272932aad277e6eab07ba8e08f917a396dc0edc4a",
+    "knowledge/gamma.md": "1815f61f977fff4def3a3548afb7f404e43f5ecc59842f586d5369c89b9311b4",
+    "knowledge/index.md": "c5a3d0e90d93a21b65cdfba3eb1eaf7f92c4fb61083404d2cfcd4980993c779b",
+    "vocabulary.json": "d36cc8a40f2b298f586d2d309b0a6584169a8692c27f8617b58f55c61a669bdd"
+  }
+}

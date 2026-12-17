@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/cora-adapter/cora/main/schemas/adapter_config.schema.json",
+  "title": "CoRA adapter_config.json",
+  "description": "Profile and matrix axes of a CoRA 1.0-rc.1 package.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "version", "architecture", "rank", "alpha", "pages", "base"],
+  "properties": {
+    "format": { "const": "cora" },
+    "version": { "const": "1.0-rc.1" },
+    "architecture": { "const": "lexical-rank2" },
+    "rank": { "const": 2 },
+    "alpha": { "type": "number", "exclusiveMinimum": 0, "default": 2 },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_-]{1,120}\\.md$",
+        "not": { "pattern": "^(?i:con|prn|aux|nul|index|com[1-9]|lpt[1-9])\\.md$" }
+      }
+    },
+    "base": {
+      "type": "string",
+      "pattern": "^wiki-rank2-v1:[0-9a-f]{64}$"
+    }
+  }
+}

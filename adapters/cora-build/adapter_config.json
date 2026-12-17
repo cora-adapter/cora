@@ -1,0 +1,16 @@
+{
+  "format": "cora",
+  "version": "1.0-rc.1",
+  "architecture": "lexical-rank2",
+  "rank": 2,
+  "alpha": 2.0,
+  "pages": [
+    "cross-compilation.md",
+    "feature-resolution.md",
+    "incremental-cache.md",
+    "offline-vendoring.md",
+    "reproducible-timestamps.md",
+    "workspace-drift.md"
+  ],
+  "base": "wiki-rank2-v1:36b1747d2e22f3f33a3a5a87bcd894aa3b13fddca62cd412e503f93fdab07e63"
+}

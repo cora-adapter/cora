@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CoRA · Portable context adapters</title>
+<link rel="icon" href="assets/mark.svg">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:2rem clamp(1rem,5vw,5rem) 6rem;max-width:1100px;background:#fafaf8;color:#181818;font:18px/1.55 "Geist",system-ui,sans-serif}nav,header{display:flex;align-items:center;gap:1.25em;flex-wrap:wrap}nav strong{margin-right:auto;font-size:1.3em}nav img{width:42px}a{color:inherit;text-underline-offset:5px}a:hover{color:#b33122}header{padding:6rem 0 4rem}h1{font-size:clamp(3rem,7.4vw,5.6rem);line-height:1;letter-spacing:-.065em;margin:.3em 0}h2{margin-top:2.5em;letter-spacing:-.045em}small{font:600 .8rem monospace;color:#af351f;letter-spacing:.08em}p{max-width:63ch}pre{overflow:auto;background:#141414;color:#fff;border-radius:16px;padding:1.5em;font:15px/1.85 monospace}b{color:#ff705f}section{border-top:1px solid #ccc}footer{margin-top:4rem;font-size:.87em}
+</style>
+<nav><img src="assets/mark.svg" alt=""><strong>CoRA</strong><a href="#try">Quickstart</a><a href="https://github.com/cora-adapter/cora/tree/main/spec">Format</a><a href="https://github.com/cora-adapter/cora">GitHub ↗</a></nav>
+<header><div><small>EXPERIMENTAL · FORMAT 1.0 CANDIDATE</small><h1>Models change.<br>Skills stay.</h1><p>Train a small selector to find useful procedures. Bring the same file to a local model or a hosted API. Explore what transfers with the model weights untouched.</p></div></header>
+<section id="try"><h2>Try one question</h2><p>From the source directory, use Rust 1.95 to create a starter project. Each command runs offline once Cargo dependencies are installed.</p>
+<pre><b>cargo</b> run --locked -- init demo
+<b>cargo</b> run --locked -- train --knowledge demo/knowledge --dataset demo/train.jsonl --output demo/skill
+<b>cargo</b> run --locked -- pack demo/skill --output demo/build.cora
+<b>cargo</b> run --locked -- query demo/build.cora --input LNK2019</pre>
+<p>Expect <code>link.md</code>. The learned weights associate an error code with a procedure that explains how to check a missing symbol.</p>
+<h2>What the adapter learns</h2><p>Two SafeTensors matrices adjust the order of Markdown pages. An uncertain match yields no page. A host can include the selected evidence in a prompt or expose it as a tool result. It retains control over every action.</p>
+<p><a href="https://github.com/cora-adapter/cora/blob/main/docs/guide.md">Author a procedure</a> · <a href="https://github.com/cora-adapter/cora/blob/main/docs/release.md">Verify a bundle</a> · <a href="https://github.com/cora-adapter/cora/blob/main/README.zh-CN.md">简体中文</a></p></section>
+<footer>CoRA · Contextual Low-Rank Adaptation · Apache-2.0</footer></html>

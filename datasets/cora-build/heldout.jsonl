@@ -1,0 +1,53 @@
+{"input": {"query": "incremental build cache hit rate dropped after an unrelated change"}, "source": "incremental-cache.md"}
+{"input": {"query": "cache size grew without bound since the last release"}, "source": "incremental-cache.md"}
+{"input": {"query": "cached build output differs from a clean build"}, "source": "incremental-cache.md"}
+{"input": {"query": "clear the cache directory and rebuild from scratch"}, "source": "incremental-cache.md"}
+{"input": {"query": "stale fingerprints make the rebuilt program differ from the recorded checksum"}, "source": "incremental-cache.md"}
+{"input": {"query": "how many entries are in the incremental cache directory"}, "source": "incremental-cache.md"}
+{"input": {"query": "disable the incremental cache for one build to compare outputs"}, "source": "incremental-cache.md"}
+{"input": {"query": "the cache is reused across unrelated branches"}, "source": "incremental-cache.md"}
+{"input": {"query": "rebuild without the cache and compare the digest with the release"}, "source": "incremental-cache.md"}
+{"input": {"query": "a stale cache returns a wrong result after a dependency change"}, "source": "incremental-cache.md"}
+{"input": {"query": "does the incremental cache survive a branch switch"}, "source": "incremental-cache.md"}
+{"input": {"query": "measure the cache hit rate before and after the change"}, "source": "incremental-cache.md"}
+{"input": {"query": "the build was green but the artifact is not reproducible with the cache"}, "source": "incremental-cache.md"}
+{"input": {"query": "clear the cache and confirm the output matches the expected digest"}, "source": "incremental-cache.md"}
+{"input": {"query": "cache entries reference files that no longer exist"}, "source": "incremental-cache.md"}
+{"input": {"query": "why does the incremental cache return stale objects"}, "source": "incremental-cache.md"}
+{"input": {"query": "workspace member missing from the workspace lockfile"}, "source": "workspace-drift.md"}
+{"input": {"query": "local member added but never recorded in the lockfile"}, "source": "workspace-drift.md"}
+{"input": {"query": "build works on one machine and fails on another because of member drift"}, "source": "workspace-drift.md"}
+{"input": {"query": "shared dependency patch versions differ between members"}, "source": "workspace-drift.md"}
+{"input": {"query": "regenerate the workspace lockfile on a clean checkout"}, "source": "workspace-drift.md"}
+{"input": {"query": "the member list printed by the build does not match the recorded list"}, "source": "workspace-drift.md"}
+{"input": {"query": "workspace points at a different path than the lockfile records"}, "source": "workspace-drift.md"}
+{"input": {"query": "pin the shared dependencies and rebuild"}, "source": "workspace-drift.md"}
+{"input": {"query": "members disagree about the resolved version of a shared crate"}, "source": "workspace-drift.md"}
+{"input": {"query": "which workspace members are missing from the lockfile"}, "source": "workspace-drift.md"}
+{"input": {"query": "path dependency drifted from the recorded location"}, "source": "workspace-drift.md"}
+{"input": {"query": "keep the regenerated lockfile with the change that caused the drift"}, "source": "workspace-drift.md"}
+{"input": {"query": "workspace member list changed after the merge"}, "source": "workspace-drift.md"}
+{"input": {"query": "clean checkout of the recorded commit still reports drift"}, "source": "workspace-drift.md"}
+{"input": {"query": "compare the workspace manifest with the workspace lockfile"}, "source": "workspace-drift.md"}
+{"input": {"query": "local patch of a member is not captured in the lockfile"}, "source": "workspace-drift.md"}
+{"input": {"query": "a member enables a feature that another member forbids"}, "source": "feature-resolution.md"}
+{"input": {"query": "the resolved feature set grew after adding a new member"}, "source": "feature-resolution.md"}
+{"input": {"query": "the linker for the target triple cannot find the platform libraries"}, "source": "cross-compilation.md"}
+{"input": {"query": "the cross compiled program aborts at startup on the target device"}, "source": "cross-compilation.md"}
+{"input": {"query": "the vendor tree holds a package with the wrong checksum"}, "source": "offline-vendoring.md"}
+{"input": {"query": "the isolated fetch cannot reach the recorded mirror"}, "source": "offline-vendoring.md"}
+{"input": {"query": "two archives of one commit have different checksums"}, "source": "reproducible-timestamps.md"}
+{"input": {"query": "the build identifier changes on every run"}, "source": "reproducible-timestamps.md"}
+{"input": {"query": "how do I install python packages with pip"}, "source": null}
+{"input": {"query": "suggest a name for my new open source library"}, "source": null}
+{"input": {"query": "what is the difference between a list and a tuple in python"}, "source": null}
+{"input": {"query": "my team standup is too long, how do I shorten it"}, "source": null}
+{"input": {"query": "the build server fans are loud, should we replace the machine"}, "source": null}
+{"input": {"query": "the tests are all green, do we still need them nightly"}, "source": null}
+{"input": {"query": "how do I set up a vpn for remote work"}, "source": null}
+{"input": {"query": "what should we name the quarterly planning cycle"}, "source": null}
+{"input": {"query": "convert this spreadsheet formula into plain words"}, "source": null}
+{"input": {"query": "the office coffee machine is broken again"}, "source": null}
+{"input": {"query": "how do I train a model on my own documents"}, "source": null}
+{"input": {"query": "what is the airspeed velocity of an unladen swallow"}, "source": null}
+{"input": {"query": "please book the meeting room for Thursday"}, "source": null}

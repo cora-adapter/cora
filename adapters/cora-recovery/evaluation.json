@@ -1,0 +1,11 @@
+{
+  "abstentions": 10,
+  "accuracy": 0.8867924528301887,
+  "cases": 53,
+  "correct": 47,
+  "dataset": "cora-recovery",
+  "heldout_sha256": "d3cd2497eca9f72fea09a71369cafefd8b46bf7dca9140c1e274d8e566762c3a",
+  "metric": "top-1 retrieval including abstention",
+  "train_sha256": "0cc2818023d9e0eae919b01047a407c8fc903b069921cae6b6c4582a9b017476",
+  "wrong_retrievals": 6
+}
