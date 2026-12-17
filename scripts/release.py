@@ -72,13 +72,16 @@ def main():
                       lock_sha256=digest(source / "Cargo.lock"), binary_sha256=digest(stage / binary),
                       dependencies=inventory)
         (stage / "provenance.json").write_text(json.dumps(record, indent=2), encoding="utf8")
-        with zipfile.ZipFile(output, "x", compression=zipfile.ZIP_DEFLATED) as z:
+        candidate = Path(tmp) / output.name
+        with zipfile.ZipFile(candidate, "x", compression=zipfile.ZIP_DEFLATED,
+                             strict_timestamps=False) as z:
             for path in sorted(stage.rglob("*")):
                 if path.is_file():
                     z.write(path, path.relative_to(tmp))
-        with zipfile.ZipFile(output) as z:
+        with zipfile.ZipFile(candidate) as z:
             if z.testzip() or z.read(f"{stem}/{binary}") != (stage / binary).read_bytes():
                 raise SystemExit("release archive failed readback")
+        candidate.rename(output)
         checksum.write_text(f"{digest(output)}  {output.name}\n", encoding="ascii")
         print(checksum.read_text())
 
