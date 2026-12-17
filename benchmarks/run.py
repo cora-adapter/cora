@@ -103,7 +103,7 @@ def load_wiki(knowledge_dir):
             for line in header.splitlines()
             if line.strip().startswith("type:")
         )
-        if not typed or not rest.strip() or len(body.encode("utf-8")) > 8192:
+        if not typed or not rest.strip() or len(rest.encode("utf-8")) > 8192:
             continue
         pages.append({"id": name, "body": body, "terms": tokenize(body)})
     pages.sort(key=lambda page: page["id"])
@@ -417,10 +417,12 @@ def cli_query(cli, path, query):
         payload = json.loads(text)
     except ValueError:
         return None, command, "stdout is not JSON: %s" % text[:200]
-    source = None
-    if isinstance(payload, dict):
-        value = payload.get("source")
-        source = value if isinstance(value, str) else None
+    if not isinstance(payload, dict) or "source" not in payload:
+        return None, command, "missing source"
+    source = payload["source"]
+    if not ((payload.get("status") == "abstain" and source is None)
+            or (payload.get("status") == "retrieved" and isinstance(source, str) and source)):
+        return None, command, "inconsistent retrieval result"
     return source, command, None
 
 
@@ -551,6 +553,14 @@ def main(argv=None):
         }
 
         pages = dataset["pages"]
+        if dataset["checks"]["problems"]:
+            raise ValueError(dataset["checks"]["problems"])
+        if cli and os.path.isfile(bundle_path):
+            with open(bundle_path, "rb") as handle:
+                report["datasets"][name]["archive_sha256"] = hashlib.sha256(handle.read()).hexdigest()
+            with open(os.path.join(wiki_path, "adapter_config.json"), encoding="utf8") as handle:
+                if json.load(handle)["base"] != wiki_digest(pages):
+                    raise ValueError("benchmark wiki and adapter differ")
         aliases = build_alias_table(dataset["train"])
         rows = dataset["heldout"]
         per_dataset = {}

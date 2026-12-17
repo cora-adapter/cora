@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/cora-adapter/cora/main/schemas/evaluation.schema.json",
+  "title": "CoRA evaluation.json",
+  "description": "JSON object with results or an explicit unevaluated status.",
+  "type": "object",
+  "properties": {
+    "status": { "type": "string" }
+  }
+}

@@ -26,6 +26,9 @@ python scripts/verify.py migrated.cora --legacy examples/build.cora --rewrite re
 cora validate rewritten
 cora query rewritten --input "Windows LNK2019" --scores
 python scripts/adapters.py --output rebuilt
+python tests/conformance/test_conformance.py
+python scripts/interop.py
+python scripts/smoke.py
 ```
 
 The legacy JSON belongs to the example. Preserve the original for future regression checks. Compare independent scores and decisions, including abstentions. Verify the example with alpha different from rank. Compare the files of each rebuilt adapter to its published manifest. Benchmark measurements vary by host.

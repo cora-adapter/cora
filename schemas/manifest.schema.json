@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/cora-adapter/cora/main/schemas/manifest.schema.json",
+  "title": "CoRA manifest.json",
+  "description": "A single files map from every other package path to its lowercase SHA-256.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["files"],
+  "properties": {
+    "files": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^(adapter_config\\.json|adapter_model\\.safetensors|vocabulary\\.json|LICENSE|README\\.md|evaluation\\.json|knowledge/index\\.md|knowledge/[A-Za-z0-9_-]{1,120}\\.md)$"
+      },
+      "additionalProperties": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+    }
+  }
+}
