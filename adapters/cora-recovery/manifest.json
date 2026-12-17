@@ -1,0 +1,17 @@
+{
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "b21df8fba92f27aa6e45f5d6a59c2626ce192fe188d20b10e9e3631bc0fa186d",
+    "adapter_config.json": "694dda26dbbe7e61d661537f8c232b3a22cb228b79daf5dd30a3bef4a32f69ab",
+    "adapter_model.safetensors": "0edf3181412ad90953a227bfdc673ecb395e46f247fd4da20d74b2da36edca43",
+    "evaluation.json": "7b225c3dfaafa9f0ffa51606af83f62167bd66fa05d7175ff04fa05c6e0a1e77",
+    "knowledge/certificate-expiry.md": "7888fe0218619d60a4861a14437fe6f081ac56ff8331c16106de62c94d9824dd",
+    "knowledge/corrupted-cache.md": "1edf1406b41d9b733782e3aa69621583d47f2b9a4737a6758cac2b279eb31ace",
+    "knowledge/disk-pressure.md": "080b11edda6b3b3b24296cc4bc74a4ba2256e207a1744bd7c279b65b78bdaf0c",
+    "knowledge/index.md": "4a906353cc4ff7ccd102137ab123b02281c2186c5dcbade009818c59ebda06ef",
+    "knowledge/migration-rollback.md": "0db74bb9d1b3e2fda0b9ca49a62cdcae78bc0bc3f62284ed488e41ffee944f16",
+    "knowledge/partial-deploy.md": "4d647cfc0782196042b996d2abb3c0073c9cb545b4135675599153afccad77f0",
+    "knowledge/poisoned-ci.md": "88b1753590a6c1221568bdbb4ae23de5d88e6a09dd19b979521dd1505cfde6d0",
+    "vocabulary.json": "b07830246bbf03db867ee8b1f5d55f9853f9bc40dcf9b6d3d115bd211a3d233b"
+  }
+}

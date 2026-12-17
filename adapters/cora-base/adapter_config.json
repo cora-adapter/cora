@@ -1,0 +1,16 @@
+{
+  "format": "cora",
+  "version": "1.0-rc.1",
+  "architecture": "lexical-rank2",
+  "rank": 2,
+  "alpha": 2.0,
+  "pages": [
+    "dependency-resolution.md",
+    "link-failure.md",
+    "release-artifact-integrity.md",
+    "release-rollback.md",
+    "test-suite-regression.md",
+    "unstable-test.md"
+  ],
+  "base": "wiki-rank2-v1:34bedf6bc835f2c3d2b384e2e019a9829c96137df62362db346d2e543886adf6"
+}

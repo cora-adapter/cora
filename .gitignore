@@ -1,0 +1,9 @@
+/target/
+/adapter*.json
+/private/
+/qa.json
+/dist/
+__pycache__/
+.venv/
+.env
+*.pyc

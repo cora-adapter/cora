@@ -1,0 +1,24 @@
+{"input": {"query": "unexpected feature set in the resolved build graph"}, "source": "feature-resolution.md"}
+{"input": {"query": "default feature pulls in an optional dependency that is missing"}, "source": "feature-resolution.md"}
+{"input": {"query": "which features are enabled for the failing member"}, "source": "feature-resolution.md"}
+{"input": {"query": "two members disagree about a feature flag"}, "source": "feature-resolution.md"}
+{"input": {"query": "disable the feature at the level that owns it"}, "source": "feature-resolution.md"}
+{"input": {"query": "print the resolved feature list for the whole workspace"}, "source": "feature-resolution.md"}
+{"input": {"query": "cross build fails on a missing standard library target"}, "source": "cross-compilation.md"}
+{"input": {"query": "wrong linker used for the target triple"}, "source": "cross-compilation.md"}
+{"input": {"query": "the build used a different linker than the expected one"}, "source": "cross-compilation.md"}
+{"input": {"query": "C runtime for the target is not installed"}, "source": "cross-compilation.md"}
+{"input": {"query": "target program builds but does not run on the device"}, "source": "cross-compilation.md"}
+{"input": {"query": "cross compile for arm64 cannot find the runtime"}, "source": "cross-compilation.md"}
+{"input": {"query": "vendored dependencies cannot be downloaded in an isolated network"}, "source": "offline-vendoring.md"}
+{"input": {"query": "stale vendor directory disagrees with the lockfile"}, "source": "offline-vendoring.md"}
+{"input": {"query": "locked package missing from the vendor tree"}, "source": "offline-vendoring.md"}
+{"input": {"query": "fetch the dependencies from the recorded registry mirror"}, "source": "offline-vendoring.md"}
+{"input": {"query": "offline build fails on the first missing package"}, "source": "offline-vendoring.md"}
+{"input": {"query": "vendor directory sits in the search path of another workspace"}, "source": "offline-vendoring.md"}
+{"input": {"query": "two builds of the same commit differ only in timestamps"}, "source": "reproducible-timestamps.md"}
+{"input": {"query": "archive member order differs between two builds"}, "source": "reproducible-timestamps.md"}
+{"input": {"query": "normalize the build timestamp to the source date epoch"}, "source": "reproducible-timestamps.md"}
+{"input": {"query": "build identifier comes from the wall clock"}, "source": "reproducible-timestamps.md"}
+{"input": {"query": "byte for byte comparison of two build archives fails"}, "source": "reproducible-timestamps.md"}
+{"input": {"query": "make the build output deterministic across machines"}, "source": "reproducible-timestamps.md"}

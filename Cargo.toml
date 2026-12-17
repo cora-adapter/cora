@@ -1,0 +1,34 @@
+[package]
+name = "cora-adapter"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Train, verify and run portable CoRA context retrieval adapters"
+license = "Apache-2.0"
+repository = "https://github.com/cora-adapter/cora"
+keywords = ["adapter", "safetensors", "retrieval", "cora"]
+categories = ["command-line-utilities","science"]
+default-run = "cora"
+include = ["src/**","LICENSE","tool.json","README.md","spec/**","schemas/**","examples/**","tests/replay.rs","tests/format.rs"]
+autobins = false
+
+[workspace]
+resolver = "3"
+
+[[bin]]
+name = "cora"
+path = "src/main.rs"
+
+[[bin]]
+name = "portable-skill-adapter"
+path = "src/bin/compat.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+safetensors = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+tempfile = "3"
+zip = {version = "8", default-features = false}
+

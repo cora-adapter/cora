@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this software and the exact adapter digest used in your experiment."
+title: "CoRA — Contextual Low-Rank Adaptation"
+authors:
+  - name: "CoRA contributors"
+license: Apache-2.0
+version: "0.1.0"
+repository-code: "https://github.com/cora-adapter/cora"

@@ -1,0 +1,53 @@
+{"input": {"query": "the digest of the published package does not match the build output"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "verify the signature on the artifact we uploaded to the registry"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "attestation names a commit that is not the one we built"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "regenerate the software bill of materials from the packaged artifact"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "the registry mirror is serving an older copy of the package"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "checksum changed between the staging area and the public registry"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "provenance statement is missing the source repository reference"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "signature verifies against a rotated key, is it still valid"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "our artifact was tampered with after the upload, how do we tell"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "compare the component list with the previous release"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "the published file hash differs from the one recorded at packaging"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "supply chain check on the uploaded binary before we announce it"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "who signed the artifact and with which certificate chain"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "the file in the mirror has a different digest than the build log"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "rebuild the bill of materials and confirm the dependency list is complete"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "is the attestation for the tag or for the commit"}, "source": "release-artifact-integrity.md"}
+{"input": {"query": "roll the previous release back and shift traffic gradually"}, "source": "release-rollback.md"}
+{"input": {"query": "canary error rate is climbing, revert or move forward"}, "source": "release-rollback.md"}
+{"input": {"query": "promote the last known good version to production"}, "source": "release-rollback.md"}
+{"input": {"query": "revert the release but the schema change already shipped"}, "source": "release-rollback.md"}
+{"input": {"query": "drain the queued background jobs before the old version resumes"}, "source": "release-rollback.md"}
+{"input": {"query": "the release flag still points at the failed version"}, "source": "release-rollback.md"}
+{"input": {"query": "end to end check on the production endpoint after the revert"}, "source": "release-rollback.md"}
+{"input": {"query": "preview and production run different versions, unify them"}, "source": "release-rollback.md"}
+{"input": {"query": "reduce the share of the new release step by step and watch the errors"}, "source": "release-rollback.md"}
+{"input": {"query": "is the schema change compatible with the version we revert to"}, "source": "release-rollback.md"}
+{"input": {"query": "roll forward instead of back because the fix is already merged"}, "source": "release-rollback.md"}
+{"input": {"query": "the new version is warm but the error rate is high, what now"}, "source": "release-rollback.md"}
+{"input": {"query": "undo the release safely with a gradual traffic shift"}, "source": "release-rollback.md"}
+{"input": {"query": "the deployment failed halfway, put the previous version back"}, "source": "release-rollback.md"}
+{"input": {"query": "after the rollback the queue workers still run the new code"}, "source": "release-rollback.md"}
+{"input": {"query": "revert the release and confirm the flag is cleared"}, "source": "release-rollback.md"}
+{"input": {"query": "two crates in the graph insist on different patch versions"}, "source": "dependency-resolution.md"}
+{"input": {"query": "the lockfile holds a version the manifest forbids, how to fix"}, "source": "dependency-resolution.md"}
+{"input": {"query": "the linker reports a missing symbol from a prebuilt archive"}, "source": "link-failure.md"}
+{"input": {"query": "import of a shared library fails to resolve in the release archive"}, "source": "link-failure.md"}
+{"input": {"query": "the flaky case only fails when the suite runs in parallel"}, "source": "unstable-test.md"}
+{"input": {"query": "timeout appears only under repeated runs of the suite"}, "source": "unstable-test.md"}
+{"input": {"query": "the golden file changed and the assertion now fails"}, "source": "test-suite-regression.md"}
+{"input": {"query": "mutation score dropped and the gate refuses the build"}, "source": "test-suite-regression.md"}
+{"input": {"query": "how do I write a python list comprehension"}, "source": null}
+{"input": {"query": "what is the capital city of Peru"}, "source": null}
+{"input": {"query": "recommend a laptop for machine learning work"}, "source": null}
+{"input": {"query": "how do I change a tire on a bicycle"}, "source": null}
+{"input": {"query": "translate this sentence into Spanish for my holiday notes"}, "source": null}
+{"input": {"query": "the release notes need a rewrite, who should write them"}, "source": null}
+{"input": {"query": "what font size should body text use on the website"}, "source": null}
+{"input": {"query": "how long should a daily standup last"}, "source": null}
+{"input": {"query": "the build feels slow, can we make the compiler faster"}, "source": null}
+{"input": {"query": "the tests are all green, should we still run them every hour"}, "source": null}
+{"input": {"query": "how do I compress a large video file"}, "source": null}
+{"input": {"query": "what is the weather forecast for tomorrow in Calgary"}, "source": null}
+{"input": {"query": "please summarise this meeting transcript in three bullets"}, "source": null}

@@ -1,0 +1,38 @@
+[
+  {
+    "input": {
+      "query": "LNK2019 unresolved external"
+    },
+    "source": "link.md"
+  },
+  {
+    "input": {
+      "query": "undefined reference native"
+    },
+    "source": "link.md"
+  },
+  {
+    "input": {
+      "query": "cargo resolver conflict"
+    },
+    "source": "deps.md"
+  },
+  {
+    "input": {
+      "query": "crate semver mismatch"
+    },
+    "source": "deps.md"
+  },
+  {
+    "input": {
+      "query": "flaky intermittent CI"
+    },
+    "source": "tests.md"
+  },
+  {
+    "input": {
+      "query": "race nondeterministic suite"
+    },
+    "source": "tests.md"
+  }
+]

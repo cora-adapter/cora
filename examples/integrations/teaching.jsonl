@@ -1,0 +1,4 @@
+{"approved":true,"verified":true,"symptom":"LNK2019 unresolved external","procedure":"link.md","span":{"attributes":[{"key":"lite_skill.telemetry.retries","value":{"intValue":"1"}}]}}
+{"approved":true,"verified":true,"symptom":"semver resolution","procedure":"deps.md"}
+{"approved":false,"verified":true,"symptom":"do not export","procedure":"link.md"}
+{"approved":true,"verified":true,"symptom":"intermittent CI","procedure":"tests.md"}
